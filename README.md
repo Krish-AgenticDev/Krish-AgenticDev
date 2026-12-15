@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:0284C7&height=205&section=header&text=Krish%20%7C%20Agentic%20AI%20Developer&fontSize=36&fontColor=F8FAFC&fontAlignY=38&desc=Multi-Agent%20Systems%20%C2%B7%20Zero-Trust%20AI%20Governance%20%C2%B7%20Cloud%20RAG%20%C2%B7%20Knowledge%20Graphs&descSize=15&descAlignY=58" width="100%" alt="Krish Agentic AI Developer Banner" />
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:09090B%2C50:1E1B4B%2C100:0369A1&height=175&section=header&text=Krish%20%7C%20Agentic%20AI%20Developer&fontSize=38&fontColor=FFFFFF&fontAlignY=40&desc=Multi-Agent%20Systems%20%C2%B7%20Zero-Trust%20AI%20Governance%20%C2%B7%20Cloud%20RAG%20%C2%B7%20Knowledge%20Graphs&descSize=15&descAlignY=63" width="100%" alt="Krish Agentic AI Developer Banner" />
 
 <p>
   <a href="#technology-ecosystem"><b>Technology Ecosystem</b></a> &nbsp;·&nbsp;
@@ -8,10 +8,11 @@
   <a href="https://github.com/Krish-AgenticDev?tab=repositories"><b>GitHub Profile</b></a>
 </p>
 
-</div>
+<p>
+  Production AI systems fail at security boundaries, unthrottled LLM traffic, ungrounded retrieval, and missing observability. Across <b>14 open-source projects</b>, I build end-to-end agentic platforms combining <b>Google ADK, LangGraph, and CrewAI</b> with <b>Terraform IaC, zero-trust policy engines, hybrid retrieval, and EvalOps telemetry</b>.
+</p>
 
-> [!IMPORTANT]
-> **Engineering Focus:** Production AI systems fail at security boundaries, unthrottled LLM traffic, ungrounded retrieval, and missing observability. Across **14 open-source projects**, I build end-to-end agentic platforms combining **Google ADK, LangGraph, and CrewAI** with **Terraform IaC, zero-trust policy engines, hybrid retrieval, and EvalOps telemetry**.
+</div>
 
 ---
 
@@ -22,26 +23,26 @@
 <table>
   <tr>
     <td align="center" width="33%" valign="top">
-      <h4>💻 Languages & App Stack</h4>
+      <h4>💻 Languages &amp; App Stack</h4>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,ts,nextjs,react,fastapi,tailwind,pytorch,bash&perline=4&theme=dark" />
-        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,ts,nextjs,react,fastapi,tailwind,pytorch,bash&perline=4&theme=light" />
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cts%2Cnextjs%2Creact%2Cfastapi%2Ctailwind%2Cpytorch%2Cbash&perline=4&theme=dark" />
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py%2Cts%2Cnextjs%2Creact%2Cfastapi%2Ctailwind%2Cpytorch%2Cbash&perline=4&theme=light" />
         <img src="https://skillicons.dev/icons?i=py,ts,nextjs,react,fastapi,tailwind,pytorch,bash&perline=4" alt="Languages and Frameworks" />
       </picture>
     </td>
     <td align="center" width="34%" valign="top">
-      <h4>☁️ Cloud, IaC & DevOps</h4>
+      <h4>☁️ Cloud, IaC &amp; DevOps</h4>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=gcp,terraform,docker,kubernetes,githubactions,jenkins,linux,git&perline=4&theme=dark" />
-        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=gcp,terraform,docker,kubernetes,githubactions,jenkins,linux,git&perline=4&theme=light" />
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=gcp%2Cterraform%2Cdocker%2Ckubernetes%2Cgithubactions%2Cjenkins%2Clinux%2Cgit&perline=4&theme=dark" />
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=gcp%2Cterraform%2Cdocker%2Ckubernetes%2Cgithubactions%2Cjenkins%2Clinux%2Cgit&perline=4&theme=light" />
         <img src="https://skillicons.dev/icons?i=gcp,terraform,docker,kubernetes,githubactions,jenkins,linux,git&perline=4" alt="Cloud and DevOps Stack" />
       </picture>
     </td>
     <td align="center" width="33%" valign="top">
-      <h4>🗄️ Data, Cache & Telemetry</h4>
+      <h4>🗄️ Data, Cache &amp; Telemetry</h4>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres,redis,sqlite,elasticsearch,prometheus,grafana&perline=3&theme=dark" />
-        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=postgres,redis,sqlite,elasticsearch,prometheus,grafana&perline=3&theme=light" />
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres%2Credis%2Csqlite%2Celasticsearch%2Cprometheus%2Cgrafana&perline=3&theme=dark" />
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=postgres%2Credis%2Csqlite%2Celasticsearch%2Cprometheus%2Cgrafana&perline=3&theme=light" />
         <img src="https://skillicons.dev/icons?i=postgres,redis,sqlite,elasticsearch,prometheus,grafana&perline=3" alt="Data and Telemetry Stack" />
       </picture>
     </td>
@@ -63,7 +64,7 @@
 ## Complete Repository Catalog (14 Projects)
 
 <details open>
-  <summary><b>☁️ 1. Cloud-Native RAG & Terraform Platforms (3 Repositories)</b></summary>
+  <summary><b>☁️ 1. Cloud-Native RAG &amp; Terraform Platforms (3 Repositories)</b></summary>
 
   <br/>
 
@@ -78,8 +79,8 @@
       <td>Eventarc + Document AI ingestion, LangGraph routing, Qdrant + FlashRank ONNX reranking, Redis cache, Cloud SQL checkpoints.</td>
       <td>
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,gcp,fastapi,postgres,redis,terraform,docker&theme=dark" />
-          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,gcp,fastapi,postgres,redis,terraform,docker&theme=light" />
+          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cgcp%2Cfastapi%2Cpostgres%2Credis%2Cterraform%2Cdocker&theme=dark" />
+          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py%2Cgcp%2Cfastapi%2Cpostgres%2Credis%2Cterraform%2Cdocker&theme=light" />
           <img src="https://skillicons.dev/icons?i=py,gcp,fastapi,postgres,redis,terraform,docker" height="24" alt="Tech Stack" />
         </picture>
       </td>
@@ -89,8 +90,8 @@
       <td>NeMo Guardrails ingress rail, Redis semantic vector cache, cyclic LangGraph runtime, Portkey failover, Qdrant, and EvalOps Workbench.</td>
       <td>
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,gcp,fastapi,postgres,redis,terraform,githubactions&theme=dark" />
-          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,gcp,fastapi,postgres,redis,terraform,githubactions&theme=light" />
+          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cgcp%2Cfastapi%2Cpostgres%2Credis%2Cterraform%2Cgithubactions&theme=dark" />
+          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py%2Cgcp%2Cfastapi%2Cpostgres%2Credis%2Cterraform%2Cgithubactions&theme=light" />
           <img src="https://skillicons.dev/icons?i=py,gcp,fastapi,postgres,redis,terraform,githubactions" height="24" alt="Tech Stack" />
         </picture>
       </td>
@@ -100,8 +101,8 @@
       <td>Terraform IaC stack provisioning Cloud API Gateway quotas, Cloud Run v2 hardening, Firestore SHA-256 verdict cache, and Vertex AI Gemini.</td>
       <td>
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,gcp,terraform,docker,linux&theme=dark" />
-          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,gcp,terraform,docker,linux&theme=light" />
+          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cgcp%2Cterraform%2Cdocker%2Clinux&theme=dark" />
+          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py%2Cgcp%2Cterraform%2Cdocker%2Clinux&theme=light" />
           <img src="https://skillicons.dev/icons?i=py,gcp,terraform,docker,linux" height="24" alt="Tech Stack" />
         </picture>
       </td>
@@ -111,7 +112,7 @@
 </details>
 
 <details open>
-  <summary><b>🛡️ 2. AI Governance, Security & Traffic Control (4 Repositories)</b></summary>
+  <summary><b>🛡️ 2. AI Governance, Security &amp; Traffic Control (4 Repositories)</b></summary>
 
   <br/>
 
@@ -126,8 +127,8 @@
       <td>Six-layer AP governance with SPIFFE/SPIRE attestation, Keycloak OIDC, Cedar PDP, Landlock sandboxed OCR, Presidio PII, WORM ledger, and Next.js portal.</td>
       <td>
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,ts,nextjs,react,tailwind,postgres,docker&theme=dark" />
-          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,ts,nextjs,react,tailwind,postgres,docker&theme=light" />
+          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cts%2Cnextjs%2Creact%2Ctailwind%2Cpostgres%2Cdocker&theme=dark" />
+          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py%2Cts%2Cnextjs%2Creact%2Ctailwind%2Cpostgres%2Cdocker&theme=light" />
           <img src="https://skillicons.dev/icons?i=py,ts,nextjs,react,tailwind,postgres,docker" height="24" alt="Tech Stack" />
         </picture>
       </td>
@@ -137,8 +138,8 @@
       <td>L3/L4 autonomous incident triage using LangGraph, MCP diagnostics, Prometheus/Docker inspection, secret scrubbing, Bifrost gateway, Jaeger, and DeepEval.</td>
       <td>
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,fastapi,docker,redis,prometheus,grafana,jenkins&theme=dark" />
-          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,fastapi,docker,redis,prometheus,grafana,jenkins&theme=light" />
+          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cfastapi%2Cdocker%2Credis%2Cprometheus%2Cgrafana%2Cjenkins&theme=dark" />
+          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py%2Cfastapi%2Cdocker%2Credis%2Cprometheus%2Cgrafana%2Cjenkins&theme=light" />
           <img src="https://skillicons.dev/icons?i=py,fastapi,docker,redis,prometheus,grafana,jenkins" height="24" alt="Tech Stack" />
         </picture>
       </td>
@@ -148,8 +149,8 @@
       <td>Four-stage security gateway combining regex PII shielding, NVIDIA NeMo Colang intent filtering, FAISS retrieval, and outbound leak detection.</td>
       <td>
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,pytorch,docker,linux&theme=dark" />
-          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,pytorch,docker,linux&theme=light" />
+          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cpytorch%2Cdocker%2Clinux&theme=dark" />
+          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py%2Cpytorch%2Cdocker%2Clinux&theme=light" />
           <img src="https://skillicons.dev/icons?i=py,pytorch,docker,linux" height="24" alt="Tech Stack" />
         </picture>
       </td>
@@ -159,8 +160,8 @@
       <td>Portkey AI Gateway control plane enforcing automatic provider failover, 70/30 weighted load splits, timeout deadlines, retries, and semantic caching.</td>
       <td>
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,fastapi,redis,docker&theme=dark" />
-          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,fastapi,redis,docker&theme=light" />
+          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cfastapi%2Credis%2Cdocker&theme=dark" />
+          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py%2Cfastapi%2Credis%2Cdocker&theme=light" />
           <img src="https://skillicons.dev/icons?i=py,fastapi,redis,docker" height="24" alt="Tech Stack" />
         </picture>
       </td>
@@ -170,7 +171,7 @@
 </details>
 
 <details open>
-  <summary><b>🤖 3. Google ADK, Multi-Agent Memory & Observability (5 Repositories)</b></summary>
+  <summary><b>🤖 3. Google ADK, Multi-Agent Memory &amp; Observability (5 Repositories)</b></summary>
 
   <br/>
 
@@ -185,8 +186,8 @@
       <td>Multi-domain Google Gemini ADK and Gemma engineering suite spanning cognitive state, <code>SequentialAgent</code> PDF RAG, domain crews, and QLoRA tuning.</td>
       <td>
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,gcp,pytorch,postgres&theme=dark" />
-          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,gcp,pytorch,postgres&theme=light" />
+          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cgcp%2Cpytorch%2Cpostgres&theme=dark" />
+          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py%2Cgcp%2Cpytorch%2Cpostgres&theme=light" />
           <img src="https://skillicons.dev/icons?i=py,gcp,pytorch,postgres" height="24" alt="Tech Stack" />
         </picture>
       </td>
@@ -196,8 +197,8 @@
       <td>Progressive ADK lifecycle from SQLite <code>DatabaseSessionService</code> memory to Tavily MCP REST APIs (<code>adk api_server</code>) and serverless Cloud Run deployment.</td>
       <td>
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,gcp,sqlite,fastapi,docker&theme=dark" />
-          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,gcp,sqlite,fastapi,docker&theme=light" />
+          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cgcp%2Csqlite%2Cfastapi%2Cdocker&theme=dark" />
+          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py%2Cgcp%2Csqlite%2Cfastapi%2Cdocker&theme=light" />
           <img src="https://skillicons.dev/icons?i=py,gcp,sqlite,fastapi,docker" height="24" alt="Tech Stack" />
         </picture>
       </td>
@@ -207,8 +208,8 @@
       <td>Pydantic Logfire span instrumentation, Filebeat + Logstash + Elasticsearch + Kibana logging, rate-limit middleware, and decoupled 3-stage DeepEval scoring.</td>
       <td>
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,elasticsearch,kubernetes,docker&theme=dark" />
-          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,elasticsearch,kubernetes,docker&theme=light" />
+          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Celasticsearch%2Ckubernetes%2Cdocker&theme=dark" />
+          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py%2Celasticsearch%2Ckubernetes%2Cdocker&theme=light" />
           <img src="https://skillicons.dev/icons?i=py,elasticsearch,kubernetes,docker" height="24" alt="Tech Stack" />
         </picture>
       </td>
@@ -218,8 +219,8 @@
       <td>Five-stage Groq Llama 3.3 + Gemini 2.5 Flash Lite synthesis pipeline instrumented with zero-code and explicit <code>@traceable</code> LangSmith hierarchical run trees.</td>
       <td>
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,gcp,fastapi,docker&theme=dark" />
-          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,gcp,fastapi,docker&theme=light" />
+          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cgcp%2Cfastapi%2Cdocker&theme=dark" />
+          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py%2Cgcp%2Cfastapi%2Cdocker&theme=light" />
           <img src="https://skillicons.dev/icons?i=py,gcp,fastapi,docker" height="24" alt="Tech Stack" />
         </picture>
       </td>
@@ -229,8 +230,8 @@
       <td>Modular CrewAI foundry covering Mem0 Cloud + SQLite memory tiers, JSON/CSV/TXT knowledge pipelines, multimodal vision crews, and hierarchical guardrails.</td>
       <td>
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,sqlite,docker,git&theme=dark" />
-          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,sqlite,docker,git&theme=light" />
+          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Csqlite%2Cdocker%2Cgit&theme=dark" />
+          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py%2Csqlite%2Cdocker%2Cgit&theme=light" />
           <img src="https://skillicons.dev/icons?i=py,sqlite,docker,git" height="24" alt="Tech Stack" />
         </picture>
       </td>
@@ -240,7 +241,7 @@
 </details>
 
 <details open>
-  <summary><b>🕸️ 4. Autonomous Knowledge Graphs & Ontology Induction (2 Repositories)</b></summary>
+  <summary><b>🕸️ 4. Autonomous Knowledge Graphs &amp; Ontology Induction (2 Repositories)</b></summary>
 
   <br/>
 
@@ -255,8 +256,8 @@
       <td>Eight-phase ontology induction orchestrator featuring second-pass gleaning, constraint QA category repair, and Git-backed commit/rollback history.</td>
       <td>
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,git,linux,bash&theme=dark" />
-          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,git,linux,bash&theme=light" />
+          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cgit%2Clinux%2Cbash&theme=dark" />
+          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py%2Cgit%2Clinux%2Cbash&theme=light" />
           <img src="https://skillicons.dev/icons?i=py,git,linux,bash" height="24" alt="Tech Stack" />
         </picture>
       </td>
@@ -266,8 +267,8 @@
       <td>Local SLM sliding-window extractor, cosine ontology pruning, Neo4j vector + APOC Levenshtein resolution, and NetworkX WCC topology clustering.</td>
       <td>
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,pytorch,docker,linux&theme=dark" />
-          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,pytorch,docker,linux&theme=light" />
+          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cpytorch%2Cdocker%2Clinux&theme=dark" />
+          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py%2Cpytorch%2Cdocker%2Clinux&theme=light" />
           <img src="https://skillicons.dev/icons?i=py,pytorch,docker,linux" height="24" alt="Tech Stack" />
         </picture>
       </td>
@@ -278,9 +279,13 @@
 
 ---
 
-> [!TIP]
-> **Featured Highlights:** Explore **[zero-trust-payments-governance-agent](https://github.com/Krish-AgenticDev/zero-trust-payments-governance-agent)** for zero-trust enterprise governance, **[aiops-incident-triage-agent](https://github.com/Krish-AgenticDev/aiops-incident-triage-agent)** for MCP-driven SRE triage, or **[gcp-autonomous-intelligence](https://github.com/Krish-AgenticDev/gcp-autonomous-intelligence)** for cloud-native RAG.
+<p align="center">
+  <b>Featured Highlights:</b>
+  <a href="https://github.com/Krish-AgenticDev/zero-trust-payments-governance-agent">Zero-Trust Payments Governance</a> &nbsp;·&nbsp;
+  <a href="https://github.com/Krish-AgenticDev/aiops-incident-triage-agent">AIOps Incident Triage (MCP)</a> &nbsp;·&nbsp;
+  <a href="https://github.com/Krish-AgenticDev/gcp-autonomous-intelligence">GCP Autonomous Intelligence</a>
+</p>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:0284C7&height=95&section=footer" width="100%" alt="Footer Wave Graphic" />
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:09090B%2C50:1E1B4B%2C100:0369A1&height=48&section=footer" width="100%" alt="Footer Banner" />
 </div>
